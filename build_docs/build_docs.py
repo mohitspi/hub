@@ -33,6 +33,7 @@ python tensorflow_hub/tools/build_docs.py --output_dir=/tmp/hub_api
 ```
 """
 
+import utils.session
 import os
 
 from absl import app
